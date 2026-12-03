@@ -8,7 +8,7 @@ voice, to entry.txt inside the output directory.
 import os
 import stat
 
-ENTRY = "I watched you scroll till 4am, so I took 7am off for both of us."
+ENTRY = "I watched you scroll till 4am, so I called in sick at 7am for both of us."
 
 
 def main():
